@@ -1,0 +1,1 @@
+Developer mode is activated by holding a conductor (such as two fingers of the same hand) between the ON/OFF and JOY buttons during startup. This will test the LEDs at startup. It will also turn five LEDs on the bottom right into a capacitive touch meter for the LOVE button. Other diagnostic LEDs can be enabled in the source code.
