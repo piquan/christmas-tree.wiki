@@ -10,7 +10,7 @@ I put some circuitry in there to keep it from having problems with static electr
 If you have to clean the circuit board, use distilled water only. If something sticky gets on it, you can use rubbing alcohol with a toothbrush, but be careful to avoid the signature on the back. Blot dry and set it on a paper towel.
 
 If you need more details, I’ve got plenty!
-* [[User's Guide]]
+* [[User's guide]]
 * [[Open-source licensing]]
 * [[Technical specifications]]
 * [[Developer mode]]
