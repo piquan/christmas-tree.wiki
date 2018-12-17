@@ -9,15 +9,6 @@ To power it, your best choice is a USB charger, like the one that I gave you wit
 I put some circuitry in there to keep it from having problems with static electricity, but that’s still a concern. It’s probably better to have it in a room with hardwood or tile floors instead of a carpet.
 If you have to clean the circuit board, use distilled water only. If something sticky gets on it, you can use rubbing alcohol with a toothbrush, but be careful to avoid the signature on the back. Blot dry and set it on a paper towel.
 
-If you need more details, I’ve got plenty!
-* [[User's guide]]
-* [[Open-source licensing]]
-* [[Technical specifications]]
-* [[Developer mode]]
-* [[Power-on self test]]
-* [[Debugging I/O]]
-* [[Test points]]
-* [[Reconfigurable components]]
-* [[Programming]]
+If you need more details, I’ve got plenty! For most people, the [[User's guide]] has the answers you might need. For technical information, take a look at the links in the sidebar.
 
 Enjoy, and Merry Christmas!
