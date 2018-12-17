@@ -4,4 +4,4 @@
 * C7: Interference on the RST# line can cause spurious resets. These can be minimized with a small (0.47µF) capacitor as C7.
 * C3, C4: Can be used for additional power filtering on the 5V line. Both must be populated. Recommend at least 6V for both.
 * C6: Can be used for additional power filtering on the 3.3V line.
-* R10: Normally 0Ω. Can be replaced with a small (<0.05Ω) shunt resistor for current sensing.
+* R10: Normally 0Ω. Can be replaced with a small (<0.05Ω) shunt resistor for current sensing.
